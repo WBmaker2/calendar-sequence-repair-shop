@@ -3,7 +3,7 @@
 - 기록일: 2026-08-30 (KST)
 - 상태: **자산 감사 완료; 기존 장식 자산 유지**
 - 이유: 디자인 시스템과 화면 구현 후에도 현재 SVG가 장식 역할을 충족하며, 사실성 있는 달력 정보를 이미지로 만들 필요가 없었다.
-- 기준: `/Users/kimhongnyeon/.codex/skills/education-webapp-redesign/references/asset-safety.md`
+- 기준: `~/.codex/skills/education-webapp-redesign/references/asset-safety.md`
 
 ## 현재 자산 목록
 

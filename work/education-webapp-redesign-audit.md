@@ -22,7 +22,7 @@
 
 **Pass (기능·콘텐츠 경계 기준), redesign readiness는 보완 필요.**
 
-`src/content/missions.ts`, `src/domain/calendarMath.ts`, `src/app/sessionReducer.ts`가 고정 미션·UTC 날짜 계산·응답 수정 기회를 분리한다. `README.md`와 콘텐츠 검수 문서는 학생 개인정보·네트워크·저장소를 사용하지 않는 계약을 명시한다. `node /Users/kimhongnyeon/.codex/skills/impeccable/scripts/detect.mjs --json src` 결과는 `[]`로 자동 detector findings 0건이었다.
+`src/content/missions.ts`, `src/domain/calendarMath.ts`, `src/app/sessionReducer.ts`가 고정 미션·UTC 날짜 계산·응답 수정 기회를 분리한다. `README.md`와 콘텐츠 검수 문서는 학생 개인정보·네트워크·저장소를 사용하지 않는 계약을 명시한다. `node ~/.codex/skills/impeccable/scripts/detect.mjs --json src` 결과는 `[]`로 자동 detector findings 0건이었다.
 
 현재 화면은 제품 맥락에 맞는 달력/요일/근거 문구를 갖추었지만, 헤더 도구·진행 칩·단계 카드·피드백 카드가 비슷한 테두리와 표면을 반복해 핵심 조작의 시각적 무게가 분산된다. 따라서 기능 무결성은 통과하되, 전체 리디자인의 우선 목표는 “근거를 보고 한 가지 행동을 고르는 작업대”로 화면 위계를 재편하는 것이다.
 

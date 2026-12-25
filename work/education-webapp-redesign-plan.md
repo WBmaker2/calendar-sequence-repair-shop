@@ -24,12 +24,12 @@
 
 | 역할 | 런타임 상태 | 실제 확인 경로 | 이번 단계 상태 |
 |---|---|---|---|
-| `$education-webapp-redesign` | available | `/Users/kimhongnyeon/.codex/skills/education-webapp-redesign/SKILL.md` | 로드 완료 |
-| `$impeccable` | available | `/Users/kimhongnyeon/.codex/skills/impeccable/SKILL.md` | 로드 완료; 초기 정적 감사에 사용 |
-| `$ui-ux-pro-max` | available via user-provided skill | `/Users/kimhongnyeon/.agents/skills/ui-ux-pro-max/SKILL.md`를 실제로 읽고 CLI 검색 실행 | 설계 시스템 산출 완료 |
-| `$redesign-existing-projects` | available | `/Users/kimhongnyeon/.codex/skills/redesign-existing-projects/SKILL.md` | 로드 완료; 구현은 보류 |
-| `$imagegen` | available | `/Users/kimhongnyeon/.codex/skills/imagegen/SKILL.md` | 로드 완료; 생성은 보류 |
-| Asset safety reference | available | `/Users/kimhongnyeon/.codex/skills/education-webapp-redesign/references/asset-safety.md` | 로드 완료 |
+| `$education-webapp-redesign` | available | `~/.codex/skills/education-webapp-redesign/SKILL.md` | 로드 완료 |
+| `$impeccable` | available | `~/.codex/skills/impeccable/SKILL.md` | 로드 완료; 초기 정적 감사에 사용 |
+| `$ui-ux-pro-max` | available via user-provided skill | `~/.agents/skills/ui-ux-pro-max/SKILL.md`를 실제로 읽고 CLI 검색 실행 | 설계 시스템 산출 완료 |
+| `$redesign-existing-projects` | available | `~/.codex/skills/redesign-existing-projects/SKILL.md` | 로드 완료; 구현은 보류 |
+| `$imagegen` | available | `~/.codex/skills/imagegen/SKILL.md` | 로드 완료; 생성은 보류 |
+| Asset safety reference | available | `~/.codex/skills/education-webapp-redesign/references/asset-safety.md` | 로드 완료 |
 
 사용자가 정확한 `$ui-ux-pro-max` Skill 문서와 경로를 제공했고, 2026-08-30에 실제 문서를 읽고 검색 CLI를 실행했다. 따라서 사전 게이트를 해소하고 생성된 시스템을 프로젝트 규칙에 맞게 조정한 뒤 구현 단계로 이동한다.
 
@@ -154,7 +154,7 @@ npm run test:a11y
 npm run check:lines
 npm run build
 npm run test:e2e
-node /Users/kimhongnyeon/.codex/skills/impeccable/scripts/detect.mjs --json <changed markup targets>
+node ~/.codex/skills/impeccable/scripts/detect.mjs --json <changed markup targets>
 ```
 
 7. 브라우저 CLI를 별도 포트에서 세 차례 시도했으나 npm/Playwright 캐시 권한 오류로 실행하지 못했다. 따라서 1280×800, 768×1024, 375×812, 320×568와 200% 확대의 실제 브라우저 확인은 후속 수동 게이트로 남긴다.

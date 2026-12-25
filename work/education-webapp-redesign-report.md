@@ -20,12 +20,12 @@
 
 | Skill | 상태 | 근거 |
 |---|---|---|
-| `$education-webapp-redesign` | available / loaded | `/Users/kimhongnyeon/.codex/skills/education-webapp-redesign/SKILL.md` |
-| `$impeccable` | available / loaded | `/Users/kimhongnyeon/.codex/skills/impeccable/SKILL.md`; context와 detector 실행 |
-| `$ui-ux-pro-max` | available via user-provided skill | `/Users/kimhongnyeon/.agents/skills/ui-ux-pro-max/SKILL.md`를 실제로 읽고 CLI 검색 실행 |
-| `$redesign-existing-projects` | available / loaded / not run | `/Users/kimhongnyeon/.codex/skills/redesign-existing-projects/SKILL.md`; 구현 게이트 보류 |
-| `$imagegen` | available / loaded / not run | `/Users/kimhongnyeon/.codex/skills/imagegen/SKILL.md`; 자산 생성 게이트 보류 |
-| asset safety reference | available / loaded | `/Users/kimhongnyeon/.codex/skills/education-webapp-redesign/references/asset-safety.md` |
+| `$education-webapp-redesign` | available / loaded | `~/.codex/skills/education-webapp-redesign/SKILL.md` |
+| `$impeccable` | available / loaded | `~/.codex/skills/impeccable/SKILL.md`; context와 detector 실행 |
+| `$ui-ux-pro-max` | available via user-provided skill | `~/.agents/skills/ui-ux-pro-max/SKILL.md`를 실제로 읽고 CLI 검색 실행 |
+| `$redesign-existing-projects` | available / loaded / not run | `~/.codex/skills/redesign-existing-projects/SKILL.md`; 구현 게이트 보류 |
+| `$imagegen` | available / loaded / not run | `~/.codex/skills/imagegen/SKILL.md`; 자산 생성 게이트 보류 |
+| asset safety reference | available / loaded | `~/.codex/skills/education-webapp-redesign/references/asset-safety.md` |
 
 초기에는 `$ui-ux-pro-max`가 없어 구현을 보류했으나, 사용자가 정확한 Skill 문서와 경로를 제공한 뒤 실제 문서를 읽고 CLI 검색을 실행했다. 검색 결과를 프로젝트의 오프라인·교육용 계약에 맞게 조정해 `design-system/MASTER.md`를 작성했다.
 
@@ -36,7 +36,7 @@
 - `npm run test:run`: 통과, 12개 파일·107개 테스트
 - `npm run test:a11y`: 통과, 5개 테스트
 - `npm run check:lines`: 통과, TS·TSX·CSS 500줄 이상 없음
-- `node /Users/kimhongnyeon/.codex/skills/impeccable/scripts/detect.mjs --json src`: `[]`, detector findings 0건
+- `node ~/.codex/skills/impeccable/scripts/detect.mjs --json src`: `[]`, detector findings 0건
 - `npm run test:e2e`: 브라우저 서버 준비 30초 timeout으로 보류. 후속 진단에서 4173 포트가 다른 프로젝트의 Vite 프로세스에 점유된 것을 확인했으며, 해당 사용자 프로세스는 종료하지 않았다.
 - `npm run build`: 이번 보류 실행에서는 다시 실행하지 않음. 기존 QA 문서의 과거 통과 기록은 현재 실행 증거로 재사용하지 않음.
 - VoiceOver: 프로젝트 규칙과 요청 범위상 제외

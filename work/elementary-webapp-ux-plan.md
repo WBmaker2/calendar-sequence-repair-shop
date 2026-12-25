@@ -90,7 +90,7 @@ npm run test:run
 npm run test:a11y
 npm run check:lines
 npm run build
-node /Users/kimhongnyeon/.codex/skills/impeccable/scripts/detect.mjs --json src/app/App.tsx src/features/calendar-repair/CalendarWorkbench.tsx src/features/calendar-repair/FeedbackPanel.tsx src/features/report/LearningReport.tsx src/styles/app.css src/features/calendar-repair/workbench.css
+node ~/.codex/skills/impeccable/scripts/detect.mjs --json src/app/App.tsx src/features/calendar-repair/CalendarWorkbench.tsx src/features/calendar-repair/FeedbackPanel.tsx src/features/report/LearningReport.tsx src/styles/app.css src/features/calendar-repair/workbench.css
 ```
 
 ### 동일 브라우저 시나리오
